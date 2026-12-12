@@ -106,9 +106,6 @@ DOMAIN-SUFFIX,poecdn.net
 
 DOMAIN-SUFFIX,perplexity.ai
 
-# Huggingface
-DOMAIN-SUFFIX,huggingface.co
-
 # manus
 DOMAIN-SUFFIX,manuscdn.com
 DOMAIN-SUFFIX,manus.im

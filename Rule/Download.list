@@ -407,3 +407,7 @@ DOMAIN,videos-rockstargames-com.akamaized.net
 DOMAIN-SUFFIX,boomplay.com
 
 DOMAIN-SUFFIX,katfile.online
+
+# Huggingface
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,lmstudio.ai
