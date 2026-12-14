@@ -301,3 +301,8 @@ DOMAIN-SUFFIX,ea.com
 DOMAIN-SUFFIX,demonware.net
 DOMAIN-SUFFIX,callofduty.com
 DOMAIN,prod-data-energon.infra-ext.activision.com
+
+# 流放之路2
+DOMAIN-SUFFIX,pathofexile.com
+DOMAIN-SUFFIX,pathofexile2.com
+DOMAIN-SUFFIX,grindinggear.com
